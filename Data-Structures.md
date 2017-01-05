@@ -1,6 +1,6 @@
 ## Data Structure Classes
 
-### Hash Map aka. Unordered Map
+### Hash Map aka Unordered Map
 
 The hash node is the base class of all other objects so that they can be stored in a hash lookup no matter what.
 
@@ -12,5 +12,12 @@ The hash node is the base class of all other objects so that they can be stored 
 
 ### Membership
 
-* Bit Set
+* Bit Set/Node
+* Hash Set
 
+### Lists
+
+* Fixed Array
+* Variable Array (aka EList)
+* Singly Linked List
+* Doubly Linked List
