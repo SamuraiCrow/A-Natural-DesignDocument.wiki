@@ -8,7 +8,7 @@ The hash node is the base class of all other objects so that they can be stored 
 * Pointer Hash (also Long Integer Map)
 * Custom Hash
 
-## Data Structure Interfaces
+All other classes listed below are implemented with multiple inheritance.  The header class holds the offset of the node member for each.
 
 ### Membership
 
@@ -17,7 +17,7 @@ The hash node is the base class of all other objects so that they can be stored 
 
 ### Lists
 
-* Fixed Array
+* Fixed Array (including multiple dimensions as fixed-width non-jagged arrays)
 * Variable Array (aka EList)
 * Singly Linked List
 * Doubly Linked List
