@@ -1,14 +1,14 @@
 ## Data Structure Classes
 
-### Hash Map aka Unordered Map
+All classes listed below are implemented with multiple inheritance.  If the host language doesn't implement multiple inheritance, the capability will be added using inline assembly if necessary.
 
-The hash node is the base class of all other objects so that they can be stored in a hash lookup no matter what.
+### Hash Map aka Unordered Map
 
 * String Hash
 * Pointer Hash (also Long Integer Map)
 * Custom Hash
 
-All other classes listed below are implemented with multiple inheritance.  The header class holds the offset of the node member for each.
+All other 
 
 ### Membership
 
