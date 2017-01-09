@@ -2,8 +2,8 @@
 
 ### Inital Framework
 
-1. Use and set up an up-to-date cross-compiler framework.
-1. Compile LibC++ for the Amiga
+1. Use and set up an up-to-date cross-compiler.
+1. Port LibC++ for the Amiga
 1. Convert build scripts to build LibC++ as shared libraries
 1. Add functionality lacking in LibC++ such as LLVM Abstract Data Types from the ADT directory
 
